@@ -1,12 +1,12 @@
+Requirements:
+
+* git: https://git-scm.com/downloads
 
 ![step1](https://github.com/vitalfadeev/wte/raw/master/wiki/1.png)
 
 ![step2](https://github.com/vitalfadeev/wte/raw/master/wiki/2.png)
 
 ![step3](https://github.com/vitalfadeev/wte/raw/master/wiki/3.png)
-
-
-Download git: https://git-scm.com/downloads
 
 ![step4](https://github.com/vitalfadeev/wte/raw/master/wiki/4.png)
 
