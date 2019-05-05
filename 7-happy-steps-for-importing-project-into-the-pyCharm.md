@@ -5,6 +5,9 @@
 
 ![step3](https://github.com/vitalfadeev/wte/raw/master/wiki/3.png)
 
+
+Download git: https://git-scm.com/downloads
+
 ![step4](https://github.com/vitalfadeev/wte/raw/master/wiki/4.png)
 
 ![step5](https://github.com/vitalfadeev/wte/raw/master/wiki/5.png)
