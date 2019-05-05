@@ -1,7 +1,9 @@
-Requirements:
+### Requirements:###
 
-* git: https://git-scm.com/downloads
+* download and install git: https://git-scm.com/downloads
 
+
+### Steps
 ![step1](https://github.com/vitalfadeev/wte/raw/master/wiki/1.png)
 
 ![step2](https://github.com/vitalfadeev/wte/raw/master/wiki/2.png)
